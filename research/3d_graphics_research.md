@@ -31,5 +31,18 @@ Sources:
 - https://medium.com/@jrespinozah/3d-graphics-a-beginners-guide-dbd8e2a0306a 
 - https://www.techspot.com/article/1851-3d-game-rendering-explained/ 
 
-Read next: 
+Vertex processing: 
 - https://www.techspot.com/article/1857-how-to-3d-rendering-vertex-processing/
+- 4th value in the column vector is usually labelled as the w-component 
+- w = 1: specific position in space, will translate, rotate, and scale 
+- w = 0: specific direction, stays pointed in the same way when moved
+
+Quaternions: 
+- https://www.youtube.com/watch?v=d4EgbgTm0Bg&t=2s 
+- https://www.youtube.com/watch?v=jTgdKoQv738&t=6s 
+- 4-dimensional extension of complex numbers (i,j,k fundamental quaternion units)
+- multiplying two imaginary numbers = a rotation 
+- Stereographic projection: a way of mapping points from 3D onto 2D 
+
+Next Time: 
+- https://www.petercollingridge.co.uk/explorations/pygame/using-matrices/ 
